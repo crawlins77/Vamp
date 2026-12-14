@@ -50,4 +50,4 @@ python3 generate_synthetic.py
 
 ## Licence
 
-Not chosen yet.
+MIT. See [LICENSE](LICENSE).
